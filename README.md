@@ -273,9 +273,9 @@ highlights:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m-junad-sabir/my-profile/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m-junad-sabir/my-profile/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/m-junad-sabir/my-profile/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m-junad-sabir/m-junad-sabir/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m-junad-sabir/m-junad-sabir/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/m-junad-sabir/m-junad-sabir/output/github-snake.svg" />
   </picture>
 </p>
 
